@@ -85,7 +85,7 @@
   7. Go to the Ingest Settings tab and select (or define) a label to assign to the inbound Splunk events
   8. Click "Save" go back to the "Asset Settings" tab and then click "Test Connectivity" at the bottom to validate that it is working
 - Setting up Atomic Red Team app
-  1. Download https://github.com/timfrazier1/AdversarySimulation/blob/master/phatomicredteam.tgz
+  1. Download https://github.com/timfrazier1/AdversarySimulation/blob/master/resources/phantom_apps/phatomicredteam.tgz
   2. Go to Apps from the main menu
   3. Click the "Install App" button in the upper right
   4. Select the downloaded "phatomicredteam.tgz" file
