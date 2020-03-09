@@ -8,7 +8,7 @@
   ```
   3. From the UI, Navigate to "Administrator" --> "Account Settings"
   4. Change Administrator password to a new value
-  5. From the UI, navigate to "Apps" --> "Find More Apps"
+  5. From the UI, navigate to "Apps" --> "Find More Apps"  
     - Search for "Phantom" and install "Phantom App for Splunk"  
     - Search for "lookup" and install "Lookup File Editor"  
     - Search for "CIM" and install "Splunk Common Information Model (CIM)"  
