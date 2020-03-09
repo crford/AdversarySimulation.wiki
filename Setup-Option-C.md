@@ -14,13 +14,13 @@
     - Search for "CIM" and install "Splunk Common Information Model (CIM)"  
     - Install Base64 app from Splunkbase: https://splunkbase.splunk.com/app/1922/  
     - Then restart Splunk
-  7. From the UI, navigate to "Settings" --> "Access Controls"
-  8. Click "Roles", then "admin"
+  7. From the UI, navigate to "Settings" --> "Roles"
+  8. Click "admin"
   9. Under the "inheritance" section, add the "phantom" role.  
   10. Scroll down and click "save" at the bottom.
-  11. Unless you have a valid certificate for Phantom, you will need to disable certificate validation by running:
+  11. Unless you have a valid certificate for Phantom, you will need to disable certificate validation by running this on the "logger" vm
   ```
-  curl -ku 'username:password' https://<splunk-address>:8089/servicesNS/nobody/phantom/configs/conf-phantom/verify_certs\?output_mode\=json -d value=0
+  curl -ku 'admin:password' https://127.0.0.1:8089/servicesNS/nobody/phantom/configs/conf-phantom/verify_certs\?output_mode\=json -d value=0
   ```
    - with the appropriate substitutions, of course
    - CAVEAT EMPTOR: Disabling certificate checking is not allowed in Splunk Cloud and does make the setup less secure.
