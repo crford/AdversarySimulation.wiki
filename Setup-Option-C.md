@@ -10,9 +10,12 @@
   4. Change Administrator password to a new value
   5. From the UI, navigate to "Apps" --> "Find More Apps"  
     - Search for "Phantom" and install "Phantom App for Splunk"  
+    - Search for "Phantom" and install "Phantom Remote Search"  
     - Search for "lookup" and install "Lookup File Editor"  
     - Search for "CIM" and install "Splunk Common Information Model (CIM)"  
+    - Search for "security essentials" and install "Splunk Security Essentials"  
     - Install Base64 app from Splunkbase: https://splunkbase.splunk.com/app/1922/  
+    - Install "Splunk App for Phantom Reporting" from Splunkbase: https://splunkbase.splunk.com/app/4399/  
     - Then restart Splunk
   7. From the UI, navigate to "Settings" --> "Roles"
   8. Click "admin"
