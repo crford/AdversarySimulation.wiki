@@ -18,12 +18,13 @@
   8. Click "admin"
   9. Under the "inheritance" section, add the "phantom" role.  
   10. Scroll down and click "save" at the bottom.
-  11. Unless you have a valid certificate for Phantom, you will need to disable certificate validation by running this on the "logger" vm
+  11. Unless you have a valid certificate for Phantom, you will need to disable certificate validation by running this on the "logger" vm:
+- With the appropriate substitutions, of course
+   - CAVEAT EMPTOR: Disabling certificate checking is not allowed in Splunk Cloud and does make the setup less secure.
   ```
   curl -ku 'admin:password' https://127.0.0.1:8089/servicesNS/nobody/phantom/configs/conf-phantom/verify_certs\?output_mode\=json -d value=0
   ```
-   - with the appropriate substitutions, of course
-   - CAVEAT EMPTOR: Disabling certificate checking is not allowed in Splunk Cloud and does make the setup less secure.
+   
 
   10. Create the "security" index if using the inputs.conf below
   11. Will need to make sure the lookup for attck_assets is correct, either using "Lookup Editor" Splunk app or manually editing.
